@@ -1,6 +1,6 @@
 # reconkit: Multithreaded Port Scanner and Recon Toolkit
 
-![CI](https://github.com/<your-username>/port-scanner-recon-toolkit/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/0xnutzern4me/port-scanner-recon-toolkit/actions/workflows/ci.yml/badge.svg)
 
 A fast TCP port scanner written in pure Python (standard library only). It scans with a pool of worker threads,
 grabs service banners, identifies what is running (product + version where possible) and exports results as JSON.
@@ -27,7 +27,7 @@ grabs service banners, identifies what is running (product + version where possi
 ```bash
 git clone https://github.com/<your-username>/port-scanner-recon-toolkit.git
 cd port-scanner-recon-toolkit
-pip install .                # installs the `reconkit` command (or run `python -m reconkit ...` without installing)
+pip install .                
 ```
 
 ## Usage
